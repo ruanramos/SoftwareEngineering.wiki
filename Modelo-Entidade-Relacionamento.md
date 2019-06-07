@@ -1,0 +1,1 @@
+![DER](https://trello-attachments.s3.amazonaws.com/5ce5452d10f4e54bcfe9738c/970x717/9018dafb815bffeae7a00d55b42d6c9e/DER_VoceAluga.png)
