@@ -45,7 +45,7 @@ Sumário
 
 3.11. P ROGRAMA DE FIDELIDADE ___________________________________________ 8
 
-### 1. Apresentação
+## 1. Apresentação
 
 Você-Aluga é uma empresa do grupo Você. Este grupo possui outros dois negócios: uma
 rede de hotéis e uma empresa aérea – cada qual com negócio e sistemas de informação
